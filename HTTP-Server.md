@@ -41,7 +41,6 @@ int mainHttpsTest()
 	{
 		std::cout << "EXCEPTION " << ex.what() << std::endl;
 	}
-	std::cout << "MAIN ENDED" << std::endl;
 	return 0;
 }
 ```
