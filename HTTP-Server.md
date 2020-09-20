@@ -30,7 +30,7 @@ private:
 	EBCpp::EBHTTPSServer server;
 };
 
-int mainHttpsTest()
+int main()
 {
 	try
 	{
