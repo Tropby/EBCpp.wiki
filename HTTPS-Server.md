@@ -2,8 +2,9 @@
 * EBCpp setup is done and the ebevents are working
 * Installed OpenSSL 
 * Some know how to create certificates
+* define **EB_OPENSSL** in ebconfig.h
 
-# Setup the HTTP Server
+# Setup the HTTPS Server
 ```c++
 #include "../../src/ebeventloop.h"
 #include "../../src/http/ebhttpsserver.h"
