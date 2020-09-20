@@ -24,7 +24,6 @@ private:
 
 	void newRequest( std::shared_ptr<EBCpp::EBHTTPRequest> request )
 	{
-		std::cout << "Request Received " << request->getRequestHeader().getPath() << std::endl;
 		request->sendReply("<html><head></head><body>Hello World!</body></html>");
 	}
 
