@@ -4,18 +4,18 @@
 # Setup the HTTP Server
 ```c++
 #include "../../src/ebeventloop.h"
-#include "../../src/http/ebhttpsserver.h"
+#include "../../src/http/ebplainhttpserver.h"
 
-class HTTPSTest
+class HTTPTest
 {
 public:
-	HTTPSTest() : server()
+	HTTPTest() : server()
 	{
 		server.newRequest.connect(std::bind(&HTTPSTest::newRequest, this, std::placeholders::_1 ));
 		server.bind(44544);
 	}
 
-	~HTTPSTest()
+	~HTTPTest()
 	{
 
 	}
@@ -27,14 +27,14 @@ private:
 		request->sendReply("<html><head></head><body>Hello World!</body></html>");
 	}
 
-	EBCpp::EBHTTPSServer server;
+	EBCpp::EBPlainHTTPServer server;
 };
 
 int main()
 {
 	try
 	{
-		HTTPSTest tt;
+		HTTPTest tt;
 		return EBCpp::EBEventLoop::getMainLoop().exec();
 	}
 	catch( std::exception & ex )
