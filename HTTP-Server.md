@@ -25,14 +25,7 @@ private:
 	void newRequest( std::shared_ptr<EBCpp::EBHTTPRequest> request )
 	{
 		std::cout << "Request Received " << request->getRequestHeader().getPath() << std::endl;
-
-		std::string data ="";
-		for( int i = 0; i < 1500; i++ )
-		{
-			data += std::to_string(i) + "<br />";
-		}
-
-		request->sendReply("<html><head><meta http-equiv=\"refresh\" content=\"1\"></head><body>" + data + "</body></html>");
+		request->sendReply("<html><head></head><body>Hello World!</body></html>");
 	}
 
 	EBCpp::EBHTTPSServer server;
