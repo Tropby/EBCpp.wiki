@@ -4,6 +4,19 @@
 * Some know how to create certificates
 * define **EB_OPENSSL** in ebconfig.h
 
+# Compiler / Linker Setup
+ 		For Linux
+	 		add "-I/{OPENSSL_PATH}/include" to Compiler
+ 			add "-lssl -lcrypto" to Linker
+ 			add "-L/{OPENSSL_PATH}/lib" to Linker
+
+ 		For Windows
+ 			add "-I/{OPENSSL_PATH}/include" to Compiler
+ 			add "-lssl -lcrypto" to linker
+ 			add "-L/{OPENSSL_PATH}/lib" to Linker
+ 			copy "{OPENSSL_PATH}/bin/libssl-1_1-*.dll" to output directory (exe path)
+ 			copy "{OPENSSL_PATH}/bin/libcrypto-1_1-*.dll" to output directory (exe path)
+
 # Setup the HTTPS Server
 ```c++
 #include "../../src/ebeventloop.h"
